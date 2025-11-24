@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=X1 Old Footprint=XTAL_2520 New Footprint=XTAL_3225
+Change Component Comment : Designator=R9 Old Comment=1.1K New Comment=1.2K
+Change Component Comment : Designator=R8 Old Comment=22K New Comment=30K
+Change Component Comment : Designator=R7 Old Comment=160k New Comment=220K
+Change component parameters: Designator = "X1" ("X1"); Footprint = "XTAL_2520"; UniqueID = "\ZVEWUICI" ("\ZVEWUICI")
+Change component parameters (AddParameter): Name = "LCSC"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Epson"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "TSX-3225 24.0000MF15X-AC"; VariantName = "[No Variations]"

@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=NetC2_1 Pin=X1-1
+Removed Pin From Net: NetName=GND Pin=X1-2
+Removed Pin From Net: NetName=MCU_OSC_IN Pin=X1-3
+Removed Pin From Net: NetName=GND Pin=X1-4
+Added Component: Designator=X1(XTAL_2520)
+Add component (AddParameter): Name = "Distributor Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "HY12MSMD2520FA1R30"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC2_1 Pin=X1-1
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=MCU_OSC_IN Pin=X1-3
+Added Pin To Net: NetName=GND Pin=X1-4
+Added Member To Class: ClassName=MCU Member=Component X1 12 MHZ

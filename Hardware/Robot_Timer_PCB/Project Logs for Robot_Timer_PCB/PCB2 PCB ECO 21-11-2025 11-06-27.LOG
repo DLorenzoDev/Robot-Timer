@@ -1,0 +1,36 @@
+Removed Pin From Net: NetName=BAT_IN_NEG Pin=B1-6
+Removed Pin From Net: NetName=NetC2_1 Pin=X1-1
+Removed Pin From Net: NetName=GND Pin=X1-2
+Removed Pin From Net: NetName=MCU_OSC_IN Pin=X1-3
+Removed Pin From Net: NetName=GND Pin=X1-4
+Removed Member From Class: ClassName=Battery_Management Member=B1
+Added Component: Designator=U5(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/DW01A/Fortune+Semiconductor/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Fortune Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "DW01A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-6 Fortune Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/DW01A/Fortune+Semiconductor/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=BAT_IN_NEG Pin=U5-6
+Added Pin To Net: NetName=NetC2_1 Pin=X1-1
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=MCU_OSC_IN Pin=X1-3
+Added Pin To Net: NetName=GND Pin=X1-4
+Added Pin To Net: NetName=NetC13_2 Pin=C13-2
+Added Pin To Net: NetName=NetC13_2 Pin=R13-1
+Added Pin To Net: NetName=NetC13_2 Pin=U5-5
+Added Net: Name=NetC13_2
+Added Pin To Net: NetName=NetQ1_4 Pin=Q1-4
+Added Pin To Net: NetName=NetQ1_4 Pin=U5-1
+Added Net: Name=NetQ1_4
+Added Pin To Net: NetName=NetQ1_6 Pin=Q1-6
+Added Pin To Net: NetName=NetQ1_6 Pin=U5-3
+Added Net: Name=NetQ1_6
+Added Pin To Net: NetName=NetR12_2 Pin=R12-2
+Added Pin To Net: NetName=NetR12_2 Pin=U5-2
+Added Net: Name=NetR12_2
+Added Member To Class: ClassName=Battery_Management Member=Component D5 GREEN
+Added Member To Class: ClassName=Conectors Member=Component J5 TSW-102-14-G-S
+Added Member To Class: ClassName=Conectors Member=Component P2 61300311121
+Added Member To Class: ClassName=Battery_Management Member=Component U5 DW01A
+Added Member To Class: ClassName=MCU Member=Component X1 12 MHZ

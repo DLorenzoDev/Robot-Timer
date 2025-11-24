@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=MCU_NRST Pin=SW1-12
+Removed Pin From Net: NetName=MCU_NRST Pin=SW1-12
+Removed Pin From Net: NetName=GND Pin=SW1-34
+Removed Pin From Net: NetName=GND Pin=SW1-34
+Removed Member From Class: ClassName=MCU Member=SW1
+Change Component Footprint: Designator=D3 Old Footprint=LED_0603_BLUE New Footprint=LED_0603_GREEN
+Change Component Comment : Designator=C13 Old Comment=0.1u New Comment=100n
+Change Component Comment : Designator=C4 Old Comment=1 uF New Comment=1u
+Change Component Comment : Designator=C6 Old Comment=1 uF New Comment=1u
+Change Component Comment : Designator=C8 Old Comment=1 uF New Comment=1u
+Change Component Comment : Designator=C5 Old Comment=10 nF New Comment=10n
+Change Component Comment : Designator=X1 Old Comment=12 MHZ New Comment=16MHz
+Change Component Comment : Designator=C1 Old Comment=12 pF New Comment=8p
+Change Component Comment : Designator=C2 Old Comment=12 pF New Comment=8p
+Change Component Comment : Designator=C3 Old Comment=100 nF New Comment=100n
+Change Component Comment : Designator=C7 Old Comment=100 nF New Comment=100n
+Change Component Comment : Designator=D3 Old Comment=BLUE New Comment=GREEN
+Added Component: Designator=R21(RES_0402)
+Add component (AddParameter): Name = "Distributor Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3V3 Pin=R21-1
+Added Pin To Net: NetName=MCU_NRST Pin=R21-2
+Added Member To Class: ClassName=Battery_Management Member=Component D2 SSA34HE3_A/I
+Added Member To Class: ClassName=MCU Member=Component R21 10K
