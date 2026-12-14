@@ -1,0 +1,19 @@
+%TF.GenerationSoftware,Altium Limited,Altium Designer,25.8.1 (18)*%
+G04 Layer_Color=0*
+%FSLAX45Y45*%
+%MOMM*%
+%TF.SameCoordinates,DB3190A0-E528-4E09-A829-C31ABCF128DC*%
+%TF.FilePolarity,Positive*%
+%TF.FileFunction,NonPlated,1,2,NPTH,Drill*%
+%TF.Part,Single*%
+G01*
+G75*
+%TA.AperFunction,ComponentDrill*%
+%ADD84C,0.60000*%
+D84*
+X6720001Y8700000D02*
+D03*
+X7300000D02*
+D03*
+%TF.MD5,e08186e940fce4b12bdbfc637a37c692*%
+M02*

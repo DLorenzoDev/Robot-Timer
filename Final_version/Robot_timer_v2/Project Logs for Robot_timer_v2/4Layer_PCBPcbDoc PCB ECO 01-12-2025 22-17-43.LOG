@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=GND Pin=C204-1
+Removed Pin From Net: NetName=+3V3 Pin=C204-2
+Change Component Footprint: Designator=C204 Old Footprint=CAP_0805 New Footprint=CAP_0603
+Added Component: Designator=C203(CAP_0603)
+Add component (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Distributor Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C203-2
+Added Pin To Net: NetName=+3V3 Pin=C204-1
+Added Pin To Net: NetName=GND Pin=C204-2
+Added Pin To Net: NetName=NetC203_1 Pin=C203-1
+Added Pin To Net: NetName=NetC203_1 Pin=PW SW-2
+Added Pin To Net: NetName=NetC203_1 Pin=U202-3
+Added Net: Name=NetC203_1
+Added Member To Class: ClassName=Power_management Member=Component C203 10u
+Add Class Member: Failed to add class member : Component P201 TSW-102-26-T-S

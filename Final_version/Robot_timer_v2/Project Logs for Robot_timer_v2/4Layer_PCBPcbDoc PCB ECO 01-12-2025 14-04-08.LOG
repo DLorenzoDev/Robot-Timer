@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=GND Pin=C204-1
+Removed Pin From Net: NetName=+3V3 Pin=C204-2
+Removed Member From Class: ClassName=Power_management Member=C204
+Change Component Designator: OldDesignator=BOOT NewDesignator=TP303

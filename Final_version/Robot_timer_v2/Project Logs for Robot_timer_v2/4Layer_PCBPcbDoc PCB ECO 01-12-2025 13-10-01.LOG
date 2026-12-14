@@ -1,0 +1,28 @@
+Removed Pin From Net: NetName=+3V3 Pin=D203-A
+Removed Pin From Net: NetName=NetC205_2 Pin=Power SW-1
+Removed Pin From Net: NetName=NetD204_1 Pin=Power SW-2
+Change Component Footprint: Designator=U202 Old Footprint=XDFN4_711AJ_OSI New Footprint=VREG_NCP167BMX330TBG
+Change Component Designator: OldDesignator=+ NewDesignator=TP301
+Change Component Designator: OldDesignator=- NewDesignator=TP302
+Change Component Designator: OldDesignator=CHRG NewDesignator=D201
+Change Component Designator: OldDesignator=Power SW NewDesignator=P201
+Change Component Designator: OldDesignator=STDB NewDesignator=D202
+Change component parameters: Designator = "U202" ("U202"); Footprint = "XDFN4_711AJ_OSI"; UniqueID = "\KKECAKZB" ("\KKECAKZB")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/NCP167BMX330TBG/Onsemi/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "onsemi"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "NCP167BMX330TBG"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "XDFN-4 ON Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/NCP167BMX330TBG/Onsemi/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R204(RES_0402)
+Add component (AddParameter): Name = "Distributor Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetD204_1 Pin=P201-1
+Added Pin To Net: NetName=NetC205_2 Pin=P201-2
+Added Pin To Net: NetName=+3V3 Pin=R204-2
+Added Pin To Net: NetName=NetD203_A Pin=D203-A
+Added Pin To Net: NetName=NetD203_A Pin=R204-1
+Added Net: Name=NetD203_A
+Added Member To Class: ClassName=Power_management Member=Component R204 5.1K

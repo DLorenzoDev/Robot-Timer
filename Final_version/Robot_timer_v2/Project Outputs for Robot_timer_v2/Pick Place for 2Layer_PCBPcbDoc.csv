@@ -1,0 +1,49 @@
+Altium Designer Pick and Place Locations
+C:\Users\Daniel\Desktop\Active projects\Robot Timer\Hardware\Robot_timer_v2\Project Outputs for Robot_timer_v2\Pick Place for 2Layer_PCBPcbDoc.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       02/12/25
+Time:       11:43
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Center-X(mm)","Center-Y(mm)","Rotation","Description"
+"U101","ESP32-S3-WROOM-1-N4","BottomLayer","ESP32-S3-WROOM-1","78.5000","106.2350","180","2.4 GHz Wi-Fi (802.11 b/g/n) and Bluetooth 5 (LE) Module ESP32-S3, 4MB Flash, on-board PCB antenna)"
+"C204","22u","TopLayer","CAP_0805","84.6000","95.1000","0","Capacitor SMD 0805"
+"C102","22u","TopLayer","CAP_0805","82.9000","113.8000","270","Capacitor SMD 0805"
+"C203","10u","TopLayer","CAP_0603","83.8000","99.9000","270","Capacitor SMD 0603"
+"R204","5.1K","TopLayer","RES_0402","72.7250","96.8000","0","Resistor SMD 0402"
+"U202","AMS1117-3.3","TopLayer","FP-AMS1117-IPC_C","78.6000","98.5000","180","LDO Voltage Regulators 1A, 3.3V"
+"U201","TP4057","TopLayer","SOT26","83.6020","85.9740","0","SOT23-6 BATTERY MANAGEMENT ICS R"
+"R309","270R","TopLayer","RES_0603","88.0000","112.2000","270","Resistor SMD 0603"
+"R308","5.1K","TopLayer","RES_0402","88.0000","106.6000","180","Resistor SMD 0402"
+"R307","5.1K","TopLayer","RES_0402","68.2000","96.3000","270","Resistor SMD 0402"
+"R306","5.1K","TopLayer","RES_0402","88.2000","97.7000","90","Resistor SMD 0402"
+"R305","5.1K","TopLayer","RES_0402","88.2000","99.6000","270","Resistor SMD 0402"
+"R304","5.1K","TopLayer","RES_0402","68.7000","90.8000","270","Resistor SMD 0402"
+"R303","5.1K","TopLayer","RES_0402","71.6000","90.8000","270","Resistor SMD 0402"
+"R203","5.1K","TopLayer","RES_0402","89.7000","89.8000","270","Resistor SMD 0402"
+"R202","5.1K","TopLayer","RES_0402","77.2000","88.2000","270","Resistor SMD 0402"
+"R201","5.1K","TopLayer","RES_0402","83.1000","89.0000","0","Resistor SMD 0402"
+"R102","5.1K","TopLayer","RES_0402","74.0000","113.8000","180","Resistor SMD 0402"
+"R101","5.1K","TopLayer","RES_0402","83.8000","111.2000","180","Resistor SMD 0402"
+"Q201","NTA4151PT1G","TopLayer","ONSC-SC-75-3-463-01_V","87.6000","89.7000","270","Small Signal MOSFET, -20 V, -760 mA, Single P-Channel, Gate Zener, 3-Pin SC75, Pb-Free, Tape and Reel"
+"P304","TSW-102-26-T-S","TopLayer","SMTC-TSW-102-26-XX-S","90.3000","111.5700","270","0.025" SQ Post Header, Through-hole, Vertical, -55 to 105 degC, 2.54 mm Pitch, 2-Pin, Male, RoHS"
+"P303","TSW-102-26-T-S","TopLayer","SMTC-TSW-102-26-XX-S","90.3000","105.3700","270","0.025" SQ Post Header, Through-hole, Vertical, -55 to 105 degC, 2.54 mm Pitch, 2-Pin, Male, RoHS"
+"P302","TSW-103-07-T-S","TopLayer","SMTC-TSW-103-07-X-S","66.0000","95.0000","270","0.025" SQ Post Header, Through-hole, Vertical, -55 to 105 degC, 2.54 mm Pitch, 3-Pin, Male, RoHS"
+"P301","TSW-104-08-G-S","TopLayer","SMTC-TSW-104-08-X-S","90.3000","96.5700","270","0.025" SQ Post Header, Through-hole, Vertical, -55 to 125 degC, 2.54 mm Pitch, 4-Pin, Male, RoHS"
+"P201","TSW-102-26-T-S","TopLayer","SMTC-TSW-102-26-XX-S","79.0300","93.4000","180","0.025" SQ Post Header, Through-hole, Vertical, -55 to 105 degC, 2.54 mm Pitch, 2-Pin, Male, RoHS"
+"J302","Digilent HS2 Header","TopLayer","DIGILENT_HS2","66.1000","107.5700","0","Digilent HS2 6-Pin 2.54mm Pitch Header"
+"J301","TYPE-C-31-M-12","TopLayer","TYPE-C-31-M-12","70.1000","85.7750","0","USB Type C Connector Horizontal SMT"
+"D204","BAS52-02V","TopLayer","INF-SC79_V","87.5750","92.1000","0","Silicon Schottky Diode, SC79, Reel, Green"
+"D203","GREEN","TopLayer","LED_0805_GREEN","72.7250","94.4500","90","LED 0805 GREEN SMD"
+"D202","GREEN","TopLayer","LED_0805_GREEN","79.6000","87.7000","180","LED 0805 GREEN SMD"
+"D201","BLUE","TopLayer","LED_0805_BLUE","79.6000","84.7000","180","LED 0805 RED SMD"
+"D101","BLUE","TopLayer","LED_0805_BLUE","77.5000","113.7000","180","LED 0805 YELLOW SMD"
+"C202","1u","TopLayer","CAP_0402","85.1000","89.0000","0","Capacitor SMD 0402"
+"C201","10u","TopLayer","CAP_0603","84.0000","83.0000","0","Capacitor SMD 0603"
+"C103","100n","TopLayer","CAP_0402","84.5000","114.3000","270","Capacitor SMD 0402"
+"C101","1u","TopLayer","CAP_0402","83.8000","110.2000","0","Capacitor SMD 0402"

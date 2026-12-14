@@ -1,0 +1,6 @@
+Change Component Designator: OldDesignator=BOOT NewDesignator=TP303
+Change Component Designator: OldDesignator=CHRG NewDesignator=D201
+Change Component Designator: OldDesignator=P39 NewDesignator=D101
+Change Component Designator: OldDesignator=PW SW NewDesignator=P201
+Change Component Designator: OldDesignator=STDB NewDesignator=D202
+Added Member To Class: ClassName=Power_management Member=Component P201 TSW-102-26-T-S

@@ -1,0 +1,9 @@
+Change Component Designator: OldDesignator=CHRG NewDesignator=D201
+Change Component Designator: OldDesignator=P39 NewDesignator=D101
+Change Component Designator: OldDesignator=STDB NewDesignator=D202
+Change Component Designator: OldDesignator=USB NewDesignator=J301
+Added Component: Designator=TP304(PAD_RND_1MM)
+Added Pin To Net: NetName=GND Pin=TP304-1
+Added Member To Class: ClassName=Connectors Member=Component TP304 TP_NOBOM
+Added Rule: Name=Schematic Supply Nets_5
+Added Rule: Name=Schematic Supply Nets_6
